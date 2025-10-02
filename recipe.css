@@ -1,0 +1,87 @@
+html,
+body {
+  margin: 120px;
+  padding: 0;
+  min-height: 100vh;
+  font-family: "Times New Roman", Times, serif;
+  background-color: #f5e9dc;
+}
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+}
+#box {
+  border: 1px solid #fff;
+  border-radius: 20px;
+  background-color: #ffff;
+  padding: 40px;
+}
+.images {
+  border-radius: 20px;
+}
+h1 {
+  color: #302d2c;
+  font-family: Young Serif;
+}
+.text {
+  color: #5f564d;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+}
+h3 {
+  color: #7b284f;
+}
+.Time {
+  color: #302d2c;
+  background-color: #fff5fa;
+  padding: 30px;
+  border-radius: 20px;
+  line-height: 1.8;
+}
+/* Chỉ tô mầu cho các dấu chấm trong danh sách  maker*/
+.time-list li::marker {
+  color: #7b284f;
+}
+h2 {
+  color: #854632;
+}
+.Ingredients-list {
+  color: #5f564d;
+  line-height: 1.8;
+}
+.Ingredients-list li::marker {
+  color: #854632;
+}
+.Instruction {
+  line-height: 1.8;
+}
+.Instruction-list li {
+  color: #5f564d;
+}
+.Instruction-list li::marker {
+  color: #854632;
+}
+.Nutrition p {
+  line-height: 1.8;
+  color: #5f564d;
+}
+.Nutrition-table {
+  width: 100%;
+  border-collapse: collapse; /* gộp viền */
+}
+.Nutrition-table .label {
+  text-align: left;
+  color: #5f564d; /* xám nâu nhạt */
+}
+.Nutrition-table td {
+  padding: 8px;
+  border-bottom: 1px solid #ddd; /* đường kẻ dưới mỗi hàng */
+}
+.Nutrition-table .value {
+  text-align: right;
+  font-weight: bold;
+  color: #854632; /* nâu đậm */
+  padding-right: 300px;
+}
